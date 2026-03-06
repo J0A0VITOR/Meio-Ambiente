@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Meio Ambiente nas Marginais</title>
+
+<style>
+
+:root{
+--verde:#2e7d32;
+--verde-claro:#4caf50;
+--fundo:#f4f7f6;
+--texto:#333;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+background:var(--fundo);
+color:var(--texto);
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(135deg,var(--verde),var(--verde-claro));
+color:white;
+padding:50px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:2.5rem;
+margin-bottom:10px;
+}
+
+nav{
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+}
+
+nav li{
+margin:10px;
+}
+
+nav button{
+border:none;
+background:none;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+padding:10px 18px;
+border-radius:8px;
+transition:0.3s;
+}
+
+nav button:hover{
+background:#e8f5e9;
+color:var(--verde);
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+.page{
+display:none;
+animation:fade 0.5s;
+}
+
+.active{
+display:block;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+margin-bottom:30px;
+}
+
+.card h2{
+color:var(--verde);
+margin-bottom:15px;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+margin:15px 0;
+}
+
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+font-size:14px;
+}
+
+@media(max-width:700px){
+
+header h1{
+font-size:1.8rem;
+}
+
+nav ul{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+</style>
+
+<script>
+
+function abrirPagina(pagina){
+
+document.querySelectorAll(".page").forEach(p=>{
+p.classList.remove("active")
+})
+
+document.getElementById(pagina).classList.add("active")
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Meio Ambiente nas Marginais</h1>
+<p>Conscientização ambiental sobre rios e vias urbanas</p>
+
+</header>
+
+<nav>
+<ul>
+<li><button onclick="abrirPagina('pagina1')">Problemas Ambientais</button></li>
+<li><button onclick="abrirPagina('pagina2')">Soluções Sustentáveis</button></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<!-- PAGINA 1 -->
+
+<section id="pagina1" class="page active">
+
+<div class="card">
+
+<h2>Impactos Ambientais nas Marginais</h2>
+
+<p>
+As marginais são vias importantes presentes em grandes cidades e geralmente
+acompanham rios urbanos. Apesar de facilitarem o transporte e a mobilidade,
+essas regiões enfrentam diversos desafios ambientais.
+</p>
+
+<img src="./img/img1.webp"
+alt="Marginal ao lado de rio urbano com grande fluxo de carros">
+
+<p>
+Entre os principais problemas estão a poluição da água causada por esgoto
+não tratado, lixo descartado de forma irregular e resíduos industriais.
+Além disso, o grande fluxo de veículos aumenta a emissão de gases
+poluentes e contribui para a piora da qualidade do ar.
+</p>
+
+<p>
+Outro impacto importante é a redução da vegetação natural nas margens dos
+rios, o que prejudica a biodiversidade e aumenta o risco de enchentes.
+</p>
+
+</div>
+
+</section>
+
+<!-- PAGINA 2 -->
+
+<section id="pagina2" class="page">
+
+<div class="card">
+
+<h2>Soluções para um Ambiente Mais Sustentável</h2>
+
+<p>
+Diversas iniciativas podem ajudar a melhorar a situação ambiental nas
+marginais. Programas de despoluição dos rios, tratamento adequado de
+esgoto e fiscalização ambiental são medidas fundamentais.
+</p>
+
+<img src="./img/img2.jpg"
+alt="Parque linear com árvores e ciclovia próximo a rio">
+
+<p>
+A criação de parques lineares ao longo das margens dos rios é uma solução
+cada vez mais adotada nas cidades. Esses espaços verdes ajudam a recuperar
+a vegetação, melhorar o microclima urbano e oferecer áreas de lazer para
+a população.
+</p>
+
+<p>
+A participação da sociedade também é essencial. Evitar jogar lixo em ruas
+e rios, apoiar projetos ambientais e valorizar áreas verdes são atitudes
+que ajudam a preservar o meio ambiente urbano.
+</p>
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+
+<p>Projeto educativo sobre Meio Ambiente • 2026</p>
+
+</footer>
+
+</body>
+</html>
